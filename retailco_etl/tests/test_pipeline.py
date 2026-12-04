@@ -1,5 +1,5 @@
 # 5 simple tests for validation, cleaning and the idempotent re-run.
-# Run from the "Day 1" folder:   python3 -m pytest tests -v
+# Run from the project folder:   python3 -m pytest tests -v
 # Each test works in its own temporary folder, so the real data is never touched.
 
 # python3 -m pytest tests -v

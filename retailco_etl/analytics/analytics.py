@@ -16,7 +16,7 @@ from datetime import datetime
 
 # ---- Folders and config ----
 analytics_folder = os.path.dirname(os.path.abspath(__file__))
-day_folder = os.path.join(analytics_folder, "..")    # the "Day 1" folder
+day_folder = os.path.join(analytics_folder, "..")    # the project folder
 
 with open(os.path.join(day_folder, "config.yaml")) as f:
     config = yaml.safe_load(f)
@@ -32,13 +32,16 @@ dim_store_path = os.path.join(output_folder, "dim_store.parquet")
 dim_item_path = os.path.join(output_folder, "dim_item.parquet")
 dim_order_path = os.path.join(output_folder, "dim_order.parquet")
 fact_sales_path = os.path.join(output_folder, "fact_sales.parquet")
+dim_customer_path = os.path.join(output_folder, "dim_customer.parquet")
+dim_customer_columns = ["customer_id", "customer_name", "email", "country_code", "city_name", "signup_date", "run_id"]
 
 dim_store_columns = ["store_id", "country_code", "city_name", "valid_from", "valid_to", "is_current", "run_id"]
 dim_item_columns = ["item_id", "item_type", "item_category", "item_price", "run_id"]
-dim_order_columns = ["order_id", "order_date", "store_id", "country_code", "source_file", "run_id"]
+dim_order_columns = ["order_id", "order_date", "store_id", "country_code", "customer_id", "source",
+                     "source_file", "run_id"]
 fact_sales_columns = ["order_id", "order_date", "store_id", "country_code", "city_name",
                       "item_id", "item_type", "item_category", "item_price",
-                      "quantity", "total_amount", "source_file", "run_id"]
+                      "quantity", "total_amount", "customer_id", "channel", "source", "source_file", "run_id"]
 
 FIRST_DATE = "1900-01-01"    # valid_from of the stores loaded the very first time
 LAST_DATE = "9999-12-31"     # valid_to of a store row that is still current
@@ -76,7 +79,13 @@ def get_fingerprint(path):
 def read_table(path, columns):
     # read an existing table, or start with an empty one
     if os.path.exists(path):
-        return pd.read_parquet(path)
+        table = pd.read_parquet(path)
+        for column in columns:
+            if column not in table.columns:
+                table[column] = None      # an older file that does not have the new columns yet
+        if "source" in columns:
+            table["source"] = table["source"].fillna("file")
+        return table[columns]
     return pd.DataFrame(columns=columns)
 
 
@@ -191,6 +200,9 @@ try:
         sales["order_date"] = sales["order_date"].astype(str)
         sales["source_file"] = file_name
         sales["run_id"] = run_id
+        sales["source"] = "file"          # the file pipeline has no customer and no channel
+        sales["customer_id"] = None
+        sales["channel"] = None
 
         # ---- dim_item: new items are added, a changed price is overwritten ----
         current_work = "dim_item for " + file_name
@@ -231,18 +243,98 @@ try:
                   + " | rows without a city: " + str(int(fact["city_name"].isna().sum())))
 
     # ---------------------------------------------------------------
+    # 2b. API data from PostgreSQL: customers and orders (the file part above does not depend on it)
+    # ---------------------------------------------------------------
+    api_connected = False
+    api_orders_added = 0
+    dim_customer = None
+    new_api_watermark = checkpoint.get("api_watermark", "")
+    if config.get("include_api_data", True):
+        current_work = "connecting to PostgreSQL"
+        try:
+            import psycopg2
+            from dotenv import load_dotenv
+            load_dotenv(os.path.join(day_folder, ".env"))
+            api_connection = psycopg2.connect(
+                host=os.getenv("DB_HOST", "localhost"), port=os.getenv("DB_PORT", "5432"),
+                dbname=os.getenv("DB_NAME", "retailco"), user=os.getenv("DB_USER", ""),
+                password=os.getenv("DB_PASSWORD", ""))
+            api_connected = True
+        except Exception as error:
+            print("Warning: the API data was skipped. PostgreSQL could not be used:", error)
+            write_log("Warning: the API data was skipped. PostgreSQL could not be used: " + str(error))
+
+    if api_connected:
+        cur = api_connection.cursor()
+
+        # dim_customer: one row per customer, the latest values (no history)
+        current_work = "dim_customer"
+        cur.execute("SELECT customer_id, customer_name, email, country_code, city_name, signup_date "
+                    "FROM customers ORDER BY customer_id")
+        dim_customer = pd.DataFrame(cur.fetchall(), columns=dim_customer_columns[:-1])
+        dim_customer["signup_date"] = dim_customer["signup_date"].astype(str)
+        dim_customer["run_id"] = run_id
+
+        # API orders: only the ones updated after the API watermark
+        current_work = "API orders"
+        old_watermark = new_api_watermark if new_api_watermark != "" else "1900-01-01 00:00:00"
+        cur.execute("SELECT order_id, customer_id, order_date, quantity, country_code, store_id, item_id, "
+                    "item_price, status, updated_at, channel FROM orders WHERE updated_at > %s ORDER BY updated_at",
+                    (old_watermark,))
+        api_orders = pd.DataFrame(cur.fetchall(), columns=["order_id", "customer_id", "order_date", "quantity",
+                                  "country_code", "store_id", "item_id", "item_price", "status", "updated_at", "channel"])
+        api_connection.close()
+
+        if len(api_orders) > 0:
+            api_orders["order_date"] = api_orders["order_date"].astype(str)
+            api_orders["item_price"] = api_orders["item_price"].astype(float)
+            api_orders["quantity"] = api_orders["quantity"].astype(int)
+            new_api_watermark = pd.to_datetime(api_orders["updated_at"]).max().strftime("%Y-%m-%d %H:%M:%S")
+            api_orders["source"] = "api"
+            api_orders["source_file"] = "api_orders"
+            api_orders["run_id"] = run_id
+
+            # same store lookup as the file orders: the store version that was current on the order date
+            current_work = "fact_sales for the API orders"
+            api_fact = api_orders.merge(dim_store[["store_id", "country_code", "city_name", "valid_from", "valid_to"]],
+                                        on=["store_id", "country_code"], how="left")
+            right_version = (api_fact["order_date"] >= api_fact["valid_from"]) & (api_fact["order_date"] < api_fact["valid_to"])
+            no_store = api_fact["valid_from"].isna()
+            api_fact = api_fact[right_version | no_store]
+            if len(api_fact) != len(api_orders):
+                raise Exception("The store join changed the number of API rows: "
+                                + str(len(api_orders)) + " -> " + str(len(api_fact)))
+            api_fact = api_fact.merge(dim_item[["item_id", "item_type", "item_category"]], on="item_id", how="left")
+            api_fact["total_amount"] = (api_fact["quantity"] * api_fact["item_price"]).round(2)
+
+            # an order that came back with changes replaces its old rows
+            changed_ids = set(api_orders["order_id"])
+            dim_order = dim_order[~((dim_order["source"] == "api") & dim_order["order_id"].isin(changed_ids))]
+            fact_sales = fact_sales[~((fact_sales["source"] == "api") & fact_sales["order_id"].isin(changed_ids))]
+            dim_order = pd.concat([dim_order, api_orders[dim_order_columns]], ignore_index=True)
+            fact_sales = pd.concat([fact_sales, api_fact[fact_sales_columns]], ignore_index=True)
+            api_orders_added = len(api_orders)
+
+        write_log("API data: customers in dim_customer: " + str(len(dim_customer))
+                  + " | API orders loaded: " + str(api_orders_added) + " | API watermark: " + new_api_watermark)
+        print("API data | customers:", len(dim_customer), "| API orders loaded:", api_orders_added)
+
+    # ---------------------------------------------------------------
     # 3. Save everything, then move the watermark
     # ---------------------------------------------------------------
-    if files_done > 0:
+    if files_done > 0 or api_connected:
         current_work = "saving the tables"
         save_table(dim_item, dim_item_path)
         save_table(dim_order, dim_order_path)
         save_table(fact_sales, fact_sales_path)
+        if dim_customer is not None:
+            save_table(dim_customer, dim_customer_path)
 
         # the checkpoint moves only after all the tables are saved
         for file_name in new_fingerprints:
             checkpoint["files"][file_name] = {"fingerprint": new_fingerprints[file_name]}
         checkpoint["watermark"] = watermark
+        checkpoint["api_watermark"] = new_api_watermark
         save_checkpoint()
 
     seconds = round((datetime.now() - run_started).total_seconds())

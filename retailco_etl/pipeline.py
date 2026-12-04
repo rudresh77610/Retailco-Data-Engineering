@@ -1,6 +1,6 @@
 # Runs all the layers for one date:
 #   python -m pipeline --date 2026-11-24
-# Run it from inside the "Day 1" folder.
+# Run it from inside the project folder.
 #
 # The layer files are NOT changed. Each layer normally works on every file it finds.
 # Here, for each layer, we hide the sales files of the other dates while it runs,

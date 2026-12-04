@@ -1,5 +1,5 @@
-# Day 1 config
-# Folders are relative to the "Day 1" folder.
+# Config
+# Folders are relative to the project folder.
 data_folder: data
 ingested_folder: ingest/ingested_data
 bad_rows_folder: ingest/bad_rows
@@ -21,3 +21,6 @@ transform_rejected_file: transform_rejected_rows.csv
 
 # Analytics layer
 analytics_folder: analytics/output
+
+# API data (PostgreSQL). false = the analytics layer uses only the files.
+include_api_data: true

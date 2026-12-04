@@ -16,14 +16,18 @@ and writes clean Parquet files plus files of the rejected records.
 
 ## Folder structure
 ```
-Day 1/
+retailco_etl/
 ├── config.yaml        folders and settings
 ├── pipeline.py        runs all layers for one date
 ├── data/              input files
 ├── ingest/            read the files and save them as CSV
 ├── validate/          check the rules, split valid and rejected rows
 ├── transform/         clean, convert types, add city, write Parquet
-├── analytics/         dimension and fact tables
+├── analytics/         dimension and fact tables (files + API data)
+├── mock_api/          the fake API (FastAPI)
+├── api_ingest/        API pipeline: API -> raw JSON Lines -> PostgreSQL
+├── sql/               PostgreSQL tables
+├── raw/               raw API files (made when it runs)
 ├── tests/             pytest tests
 ├── README.md
 └── sample_run_log.txt
@@ -35,7 +39,7 @@ Install the packages once:
 pip3 install pandas pyyaml openpyxl pyarrow pytest
 ```
 
-Run all layers for one date (from inside `Day 1`):
+Run all layers for one date (from inside `retailco_etl`):
 ```
 python3 -m pipeline --date 2026-12-03
 ```
@@ -113,3 +117,41 @@ The schema (column names) is in `ingest/ingest.py`.
 - The same store_id can appear in more than one country, so stores are matched on store_id + country_code.
 - The store master has no date. A changed city is applied from the day the change is seen.
 - Not checked: the order_date format in the validate layer. It is checked in the transform layer.
+
+## API pipeline (orders and customers)
+A second source: a mock API, loaded incrementally into PostgreSQL. It runs separately from the file pipeline.
+The analytics layer merges both.
+
+**Setup (once)**
+```
+pip3 install -r requirements.txt
+brew install postgresql@16
+brew services start postgresql@16
+createdb retailco
+cp .env.example .env        # then put your Mac username in DB_USER
+```
+
+**Run**
+```
+python3 mock_api/app.py                 # terminal 1: the API on http://localhost:8000
+python3 api_ingest/api_ingest.py        # terminal 2: load orders and customers
+python3 analytics/analytics.py          # merge file data and API data
+```
+To test the incremental load:
+```
+curl -X POST http://localhost:8000/admin/simulate       # new orders and changed orders
+curl -X POST http://localhost:8000/admin/add_channel    # a new field "channel" appears
+```
+Then run `api_ingest.py` again.
+
+**How it works**
+- The token (OAuth2 client credentials) lasts 15 minutes and is refreshed automatically. The client ID and secret are in `.env`.
+- At most 60 requests per minute. On HTTP 429 and 5xx the call is retried with waits of 1, 2, 4, 8 and 16 seconds, then the run fails with a log message.
+- Raw responses are saved in `raw/api/<source>/dt=<date>/` as JSON Lines.
+- Every record is checked with a Pydantic model. Bad records go to `stg_api_rejects` with the raw JSON and the error.
+- Good records go to `stg_orders` / `stg_customers`, then `INSERT ... ON CONFLICT DO UPDATE` into `orders` / `customers`.
+- The watermark (last `updated_at` loaded) is in the `etl_control` table. A failed run does not move it.
+- Every run writes a row per source in `etl_run_log`.
+- A new field like `channel` does not break the pipeline: it is optional in the model, and unknown fields stay in the raw files.
+- In analytics: `dim_customer` is new, and `dim_order` and `fact_sales` hold file orders and API orders (column `source`).
+  If PostgreSQL is not running, analytics skips the API part and still builds the file part.
