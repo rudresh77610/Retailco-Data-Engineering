@@ -1,6 +1,7 @@
 # Transformation layer
 # Reads the valid rows, cleans them, converts the types, adds city_name from the
-# store master and writes one Parquet file per date.
+# store master and writes one Parquet file per country and date:
+#   output/clean/country=<code>/dt=<date>/sales.parquet
 # python3 transform/transform.py     
 
 import hashlib
@@ -20,9 +21,11 @@ with open(os.path.join(day_folder, "config.yaml")) as f:
 ingested_folder = os.path.join(day_folder, config["ingested_folder"])
 validated_folder = os.path.join(day_folder, config["validated_folder"])
 output_folder = os.path.join(day_folder, config["transformed_folder"])
+clean_folder = os.path.join(day_folder, config["clean_folder"])
 rejected_folder = os.path.join(day_folder, config["transform_rejected_folder"])
 logs_folder = os.path.join(transform_folder, "logs")
 os.makedirs(output_folder, exist_ok=True)
+os.makedirs(clean_folder, exist_ok=True)
 os.makedirs(rejected_folder, exist_ok=True)
 os.makedirs(logs_folder, exist_ok=True)
 
@@ -68,6 +71,17 @@ def get_fingerprint(sales_path, store_path):
         with open(path, "rb") as f:
             code.update(f.read())
     return code.hexdigest()
+
+
+def clean_files_exist(date, countries):
+    # are all the country files that were saved for this date still there?
+    # (an old checkpoint has no list of countries, so the date is transformed again)
+    if countries is None:
+        return False
+    for country in countries:
+        if not os.path.exists(os.path.join(clean_folder, "country=" + country, "dt=" + date, "sales.parquet")):
+            return False
+    return True
 
 
 # ---- Clean: trim spaces, empty text becomes missing ----
@@ -155,7 +169,9 @@ try:
 
         # skip if this file was transformed before and nothing changed
         saved = checkpoint["files"].get(file_name)
-        if saved is not None and saved["fingerprint"] == fingerprint and saved["status"] == "done":
+        file_date = file_name.replace("sales_orders_", "").replace(".csv", "")
+        if (saved is not None and saved["fingerprint"] == fingerprint and saved["status"] == "done"
+                and clean_files_exist(file_date, saved.get("countries"))):
             print("Skipped (already done):", file_name)
             write_log("Skipped (already done): " + file_name)
             files_skipped = files_skipped + 1
@@ -214,25 +230,55 @@ try:
         # ---- 4. Save: Parquet for the clean rows, a CSV for the rows that could not be converted ----
         current_work = "saving the results of " + file_name
         date = file_name.replace("sales_orders_", "").replace(".csv", "")
-        output_name = "sales_clean_" + date + ".parquet"
-        output_path = os.path.join(output_folder, output_name)
-        temp_path = output_path + ".tmp"
-
         good["run_id"] = run_id
-        good[output_columns].to_parquet(temp_path, index=False)
-        os.replace(temp_path, output_path)    # the old file stays safe until the new one is complete
+
+        # one file per country: output/clean/country=<code>/dt=<date>/sales.parquet
+        # first every file is written as .tmp, then all of them are renamed
+        temp_files = []
+        rows_per_country = {}
+        for country in sorted(good["country_code"].dropna().unique()):
+            country_rows = good[good["country_code"] == country]
+            date_folder = os.path.join(clean_folder, "country=" + country, "dt=" + date)
+            os.makedirs(date_folder, exist_ok=True)
+            final_path = os.path.join(date_folder, "sales.parquet")
+            temp_path = final_path + ".tmp"
+            country_rows[output_columns].to_parquet(temp_path, index=False)
+            temp_files.append([temp_path, final_path])
+            rows_per_country[country] = len(country_rows)
+
+        if sum(rows_per_country.values()) != len(good):
+            raise Exception("Some rows have no country_code, so they cannot be saved in a country folder")
+
+        for pair in temp_files:
+            os.replace(pair[0], pair[1])    # the old file stays safe until the new one is complete
+
+        # a country with no rows for this date any more: remove its old file for this date
+        for country_folder in os.listdir(clean_folder):
+            if not country_folder.startswith("country="):
+                continue
+            country = country_folder.replace("country=", "")
+            old_date_folder = os.path.join(clean_folder, country_folder, "dt=" + date)
+            if country not in rows_per_country and os.path.exists(old_date_folder):
+                for old_name in os.listdir(old_date_folder):
+                    os.remove(os.path.join(old_date_folder, old_name))
+                os.rmdir(old_date_folder)
+                if len(os.listdir(os.path.join(clean_folder, country_folder))) == 0:
+                    os.rmdir(os.path.join(clean_folder, country_folder))    # the country has no dates left
+
+        country_text = ", ".join([c + ": " + str(rows_per_country[c]) for c in rows_per_country])
 
         save_rejected_rows(file_name, rejected[rejected_columns])
 
         # checkpoint: mark done only after everything is saved
-        checkpoint["files"][file_name] = {"fingerprint": fingerprint, "status": "done"}
+        checkpoint["files"][file_name] = {"fingerprint": fingerprint, "status": "done",
+                                          "countries": list(rows_per_country)}
         save_checkpoint()
 
         files_done = files_done + 1
         total_written = total_written + len(good)
         total_rejected = total_rejected + len(rejected)
         print("Transformed:", file_name, "| rows written:", len(good), "| rows rejected:", len(rejected))
-        write_log("Done: " + file_name + " -> " + output_name
+        write_log("Done: " + file_name + " -> clean/country=*/dt=" + date + " (" + country_text + ")"
                   + " | rows written: " + str(len(good))
                   + " | rows rejected: " + str(len(rejected))
                   + " | rows without a city: " + str(no_city)

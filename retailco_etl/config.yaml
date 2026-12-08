@@ -15,12 +15,10 @@ valid_country_codes:
   - SA
 
 # Transformation layer
-transformed_folder: transform/output
+transformed_folder: transform/output     # the store master (clean) is saved here
+clean_folder: output/clean               # clean sales: country=<code>/dt=<date>/sales.parquet
 transform_rejected_folder: transform/rejected
 transform_rejected_file: transform_rejected_rows.csv
 
 # Analytics layer
 analytics_folder: analytics/output
-
-# API data (PostgreSQL). false = the analytics layer uses only the files.
-include_api_data: true

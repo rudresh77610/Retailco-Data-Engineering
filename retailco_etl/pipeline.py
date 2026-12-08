@@ -22,8 +22,8 @@ layers = [
     ("analytics", os.path.join("analytics", "analytics.py")),
 ]
 
-# file names that carry a date: sales_orders_20261124.csv, sales_clean_20261124.parquet
-dated_prefixes = ["sales_orders_", "sales_clean_"]
+# names that carry a date: sales_orders_20261124.csv and the folder dt=20261124
+dated_prefixes = ["sales_orders_", "dt="]
 
 real_listdir = os.listdir    # keep the real function, we put it back after every layer
 

@@ -119,9 +119,34 @@ def test_cleaning_trims_spaces_and_fixes_types(tmp_path):
 
     run_layer(folder, "transform")
 
-    result = pd.read_parquet(os.path.join(folder, "transform", "output", "sales_clean_20261201.parquet"))
+    result = pd.read_parquet(os.path.join(folder, "output", "clean", "country=IN", "dt=20261201", "sales.parquet"))
     assert result.iloc[0]["country_code"] == "IN"
     assert result.iloc[0]["store_id"] == "S1"
     assert result.iloc[0]["city_name"] == "Pune"
     assert result.iloc[0]["quantity"] == 2
     assert result.iloc[0]["item_price"] == 10.5
+
+
+def test_clean_files_are_split_by_country_and_date(tmp_path):
+    pytest.importorskip("pyarrow")    # the Parquet file needs pyarrow
+    folder = str(tmp_path)
+    make_project(folder)
+    os.makedirs(os.path.join(folder, "validate", "validated_data"))
+    rows = [sale("O1", country="IN", store="S1") + ["run_a", "run_b"],
+            sale("O2", country="AE", store="S2") + ["run_a", "run_b"],
+            sale("O3", country="IN", store="S1") + ["run_a", "run_b"]]
+    pd.DataFrame(rows, columns=sales_columns + ["ingest_run_id", "run_id"]).to_csv(
+        os.path.join(folder, "validate", "validated_data", "sales_orders_20261201.csv"), index=False)
+    os.makedirs(os.path.join(folder, "ingest", "ingested_data"))
+    pd.DataFrame([["S1", "IN", "Pune", "run_x"], ["S2", "AE", "Dubai", "run_x"]],
+                 columns=["store_id", "country_code", "city_name", "run_id"]).to_csv(
+        os.path.join(folder, "ingest", "ingested_data", "store_master.csv"), index=False)
+
+    run_layer(folder, "transform")
+
+    clean = os.path.join(folder, "output", "clean")
+    india = pd.read_parquet(os.path.join(clean, "country=IN", "dt=20261201", "sales.parquet"))
+    dubai = pd.read_parquet(os.path.join(clean, "country=AE", "dt=20261201", "sales.parquet"))
+    assert len(india) == 2
+    assert len(dubai) == 1
+    assert not os.path.exists(os.path.join(clean, "country=SA"))
