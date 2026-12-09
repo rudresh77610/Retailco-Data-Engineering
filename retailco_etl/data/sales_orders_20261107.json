@@ -13,19 +13,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-006941",
-    "order_date": "2026-11-07",
-    "quantity": 4,
-    "country_code": "AE",
-    "store_id": "S078",
-    "item": {
-      "item_id": "I013",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 9.38
-    }
-  },
-  {
     "order_id": "ORD-AE-009994",
     "order_date": "2026-11-07",
     "quantity": 6,
@@ -1027,19 +1014,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-007795",
-    "order_date": "2026-11-07",
-    "quantity": 2,
-    "country_code": "AE",
-    "store_id": "S084",
-    "item": {
-      "item_id": "I002",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 2.58
-    }
-  },
-  {
     "order_id": "ORD-SA-002527",
     "order_date": "2026-11-07",
     "quantity": 7,
@@ -1430,19 +1404,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-000961",
-    "order_date": "2026-11-07",
-    "quantity": 3,
-    "country_code": "SA",
-    "store_id": "S038",
-    "item": {
-      "item_id": "I018",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 25.62
-    }
-  },
-  {
     "order_id": "ORD-AE-004540",
     "order_date": "2026-11-07",
     "quantity": 2,
@@ -1690,19 +1651,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-003236",
-    "order_date": "2026-11-07",
-    "quantity": 1,
-    "country_code": "AE",
-    "store_id": "S022",
-    "item": {
-      "item_id": "I018",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 25.62
-    }
-  },
-  {
     "order_id": "ORD-AE-009868",
     "order_date": "2026-11-07",
     "quantity": 10,
@@ -1869,19 +1817,6 @@
       "item_type": "Soft Drink",
       "item_category": "Beverages",
       "item_price": 1.61
-    }
-  },
-  {
-    "order_id": "ORD-AE-008184",
-    "order_date": "2026-11-07",
-    "quantity": 9,
-    "country_code": "AE",
-    "store_id": "S021",
-    "item": {
-      "item_id": "I011",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 19.37
     }
   },
   {
@@ -2454,6 +2389,71 @@
       "item_type": "Kitchenware",
       "item_category": "Home",
       "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-000961",
+    "order_date": "2026-11-07",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S038",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-003236",
+    "order_date": "2026-11-07",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S022",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-006941",
+    "order_date": "2026-11-07",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S078",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-AE-007795",
+    "order_date": "2026-11-07",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S084",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-AE-008184",
+    "order_date": "2026-11-07",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S021",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
     }
   }
 ]

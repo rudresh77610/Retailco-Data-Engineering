@@ -260,19 +260,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-008079",
-    "order_date": "2026-11-23",
-    "quantity": 4,
-    "country_code": "AE",
-    "store_id": "S076",
-    "item": {
-      "item_id": "I008",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.61
-    }
-  },
-  {
     "order_id": "ORD-AE-003799",
     "order_date": "2026-11-23",
     "quantity": 9,
@@ -348,19 +335,6 @@
       "item_type": "Soft Drink",
       "item_category": "Beverages",
       "item_price": 1.61
-    }
-  },
-  {
-    "order_id": "ORD-SA-004485",
-    "order_date": "2026-11-23",
-    "quantity": 3,
-    "country_code": "SA",
-    "store_id": "S086",
-    "item": {
-      "item_id": "I010",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.21
     }
   },
   {
@@ -1157,19 +1131,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-008663",
-    "order_date": "2026-11-23",
-    "quantity": 2,
-    "country_code": "SA",
-    "store_id": "S098",
-    "item": {
-      "item_id": "I021",
-      "item_type": "Oral Care",
-      "item_category": "Personal Care",
-      "item_price": 16.7
-    }
-  },
-  {
     "order_id": "ORD-AE-009297",
     "order_date": "2026-11-23",
     "quantity": 9,
@@ -1677,19 +1638,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-008076",
-    "order_date": "2026-11-23",
-    "quantity": 2,
-    "country_code": "SA",
-    "store_id": "S100",
-    "item": {
-      "item_id": "I020",
-      "item_type": "Body Care",
-      "item_category": "Personal Care",
-      "item_price": 3.11
-    }
-  },
-  {
     "order_id": "ORD-SA-008552",
     "order_date": "2026-11-23",
     "quantity": 5,
@@ -1791,19 +1739,6 @@
       "item_type": "Cleaning",
       "item_category": "Home",
       "item_price": 27.75
-    }
-  },
-  {
-    "order_id": "ORD-AE-008789",
-    "order_date": "2026-11-23",
-    "quantity": 9,
-    "country_code": "AE",
-    "store_id": "S084",
-    "item": {
-      "item_id": "I009",
-      "item_type": "Water",
-      "item_category": "Beverages",
-      "item_price": 3.95
     }
   },
   {
@@ -2129,19 +2064,6 @@
       "item_type": "Soft Drink",
       "item_category": "Beverages",
       "item_price": 1.61
-    }
-  },
-  {
-    "order_id": "ORD-AE-002566",
-    "order_date": "2026-11-23",
-    "quantity": 1,
-    "country_code": "AE",
-    "store_id": "S032",
-    "item": {
-      "item_id": "I016",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 24.07
     }
   },
   {
@@ -2496,19 +2418,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-003663",
-    "order_date": "2026-11-23",
-    "quantity": 2,
-    "country_code": "AE",
-    "store_id": "S025",
-    "item": {
-      "item_id": "I002",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 2.58
-    }
-  },
-  {
     "order_id": "ORD-AE-006799",
     "order_date": "2026-11-23",
     "quantity": 9,
@@ -2558,19 +2467,6 @@
       "item_type": "Kitchenware",
       "item_category": "Home",
       "item_price": 12.72
-    }
-  },
-  {
-    "order_id": "ORD-SA-002690",
-    "order_date": "2026-11-23",
-    "quantity": 8,
-    "country_code": "SA",
-    "store_id": "S089",
-    "item": {
-      "item_id": "I019",
-      "item_type": "Hair Care",
-      "item_category": "Personal Care",
-      "item_price": 16.76
     }
   },
   {
@@ -3000,6 +2896,110 @@
       "item_type": "Snack",
       "item_category": "Grocery",
       "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-AE-002566",
+    "order_date": "2026-11-23",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S032",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-003663",
+    "order_date": "2026-11-23",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S025",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-SA-004485",
+    "order_date": "2026-11-23",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S086",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-AE-008789",
+    "order_date": "2026-11-23",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S084",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-002690",
+    "order_date": "2026-11-23",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S089",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-008076",
+    "order_date": "2026-11-23",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S100",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-AE-008079",
+    "order_date": "2026-11-23",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S076",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-SA-008663",
+    "order_date": "2026-11-23",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S098",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
     }
   }
 ]

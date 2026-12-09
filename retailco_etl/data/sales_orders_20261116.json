@@ -78,19 +78,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-003697",
-    "order_date": "2026-11-16",
-    "quantity": 7,
-    "country_code": "AE",
-    "store_id": "S024",
-    "item": {
-      "item_id": "I014",
-      "item_type": "Lighting",
-      "item_category": "Electronics",
-      "item_price": 18.34
-    }
-  },
-  {
     "order_id": "ORD-SA-006839",
     "order_date": "2026-11-16",
     "quantity": 3,
@@ -338,19 +325,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-006920",
-    "order_date": "2026-11-16",
-    "quantity": 2,
-    "country_code": "AE",
-    "store_id": "S082",
-    "item": {
-      "item_id": "I006",
-      "item_type": "Snack",
-      "item_category": "Grocery",
-      "item_price": 17.56
-    }
-  },
-  {
     "order_id": "ORD-SA-006606",
     "order_date": "2026-11-16",
     "quantity": 8,
@@ -426,19 +400,6 @@
       "item_type": "Staple",
       "item_category": "Grocery",
       "item_price": 7.13
-    }
-  },
-  {
-    "order_id": "ORD-AE-008862",
-    "order_date": "2026-11-16",
-    "quantity": 9,
-    "country_code": "AE",
-    "store_id": "S034",
-    "item": {
-      "item_id": "I010",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.21
     }
   },
   {
@@ -1911,19 +1872,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-003508",
-    "order_date": "2026-11-16",
-    "quantity": 3,
-    "country_code": "AE",
-    "store_id": "S077",
-    "item": {
-      "item_id": "I022",
-      "item_type": "Skin Care",
-      "item_category": "Personal Care",
-      "item_price": 14.87
-    }
-  },
-  {
     "order_id": "ORD-AE-001153",
     "order_date": "2026-11-16",
     "quantity": 1,
@@ -2254,6 +2202,58 @@
     "quantity": 9,
     "country_code": "AE",
     "store_id": "S075",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-AE-003508",
+    "order_date": "2026-11-16",
+    "quantity": 9,
+    "country_code": "AE",
+    "store_id": "S077",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-006920",
+    "order_date": "2026-11-16",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S082",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-AE-008862",
+    "order_date": "2026-11-16",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-AE-003697",
+    "order_date": "2026-11-16",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S024",
     "item": {
       "item_id": "I014",
       "item_type": "Lighting",

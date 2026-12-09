@@ -585,19 +585,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-002642",
-    "order_date": "2026-11-09",
-    "quantity": 1,
-    "country_code": "AE",
-    "store_id": "S083",
-    "item": {
-      "item_id": "I021",
-      "item_type": "Oral Care",
-      "item_category": "Personal Care",
-      "item_price": 16.7
-    }
-  },
-  {
     "order_id": "ORD-AE-000737",
     "order_date": "2026-11-09",
     "quantity": 3,
@@ -660,19 +647,6 @@
       "item_type": "Accessory",
       "item_category": "Electronics",
       "item_price": 19.37
-    }
-  },
-  {
-    "order_id": "ORD-AE-007952",
-    "order_date": "2026-11-09",
-    "quantity": 1,
-    "country_code": "AE",
-    "store_id": "S035",
-    "item": {
-      "item_id": "I022",
-      "item_type": "Skin Care",
-      "item_category": "Personal Care",
-      "item_price": 14.87
     }
   },
   {
@@ -780,19 +754,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-006677",
-    "order_date": "2026-11-09",
-    "quantity": 9,
-    "country_code": "SA",
-    "store_id": "S086",
-    "item": {
-      "item_id": "I018",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 25.62
-    }
-  },
-  {
     "order_id": "ORD-SA-008653",
     "order_date": "2026-11-09",
     "quantity": 6,
@@ -855,19 +816,6 @@
       "item_type": "Hair Care",
       "item_category": "Personal Care",
       "item_price": 16.76
-    }
-  },
-  {
-    "order_id": "ORD-SA-003481",
-    "order_date": "2026-11-09",
-    "quantity": 8,
-    "country_code": "SA",
-    "store_id": "S045",
-    "item": {
-      "item_id": "I008",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.61
     }
   },
   {
@@ -1768,19 +1716,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-001064",
-    "order_date": "2026-11-09",
-    "quantity": 8,
-    "country_code": "SA",
-    "store_id": "S038",
-    "item": {
-      "item_id": "I022",
-      "item_type": "Skin Care",
-      "item_category": "Personal Care",
-      "item_price": 14.87
-    }
-  },
-  {
     "order_id": "ORD-SA-001037",
     "order_date": "2026-11-09",
     "quantity": 8,
@@ -2103,19 +2038,6 @@
       "item_type": "Accessory",
       "item_category": "Electronics",
       "item_price": 9.38
-    }
-  },
-  {
-    "order_id": "ORD-AE-000743",
-    "order_date": "2026-11-09",
-    "quantity": 10,
-    "country_code": "AE",
-    "store_id": "S025",
-    "item": {
-      "item_id": "I006",
-      "item_type": "Snack",
-      "item_category": "Grocery",
-      "item_price": 17.56
     }
   },
   {
@@ -2584,6 +2506,84 @@
       "item_type": "Kitchenware",
       "item_category": "Home",
       "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-000743",
+    "order_date": "2026-11-09",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S025",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-SA-001064",
+    "order_date": "2026-11-09",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S038",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-002642",
+    "order_date": "2026-11-09",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S083",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-003481",
+    "order_date": "2026-11-09",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S045",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-SA-006677",
+    "order_date": "2026-11-09",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S086",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-007952",
+    "order_date": "2026-11-09",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S035",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
     }
   }
 ]

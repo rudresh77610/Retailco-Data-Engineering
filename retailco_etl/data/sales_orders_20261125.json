@@ -351,19 +351,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-007605",
-    "order_date": "2026-11-25",
-    "quantity": 3,
-    "country_code": "SA",
-    "store_id": "S095",
-    "item": {
-      "item_id": "I011",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 19.37
-    }
-  },
-  {
     "order_id": "ORD-SA-000717",
     "order_date": "2026-11-25",
     "quantity": 2,
@@ -829,19 +816,6 @@
       "item_type": "Textile",
       "item_category": "Home",
       "item_price": 25.62
-    }
-  },
-  {
-    "order_id": "ORD-AE-006115",
-    "order_date": "2026-11-25",
-    "quantity": 10,
-    "country_code": "AE",
-    "store_id": "S085",
-    "item": {
-      "item_id": "I002",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 2.58
     }
   },
   {
@@ -1531,19 +1505,6 @@
       "item_type": "Staple",
       "item_category": "Grocery",
       "item_price": 8.33
-    }
-  },
-  {
-    "order_id": "ORD-SA-006270",
-    "order_date": "2026-11-25",
-    "quantity": 5,
-    "country_code": "SA",
-    "store_id": "S094",
-    "item": {
-      "item_id": "I019",
-      "item_type": "Hair Care",
-      "item_category": "Personal Care",
-      "item_price": 16.76
     }
   },
   {
@@ -2701,6 +2662,45 @@
       "item_type": "Water",
       "item_category": "Beverages",
       "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-006270",
+    "order_date": "2026-11-25",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S094",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-007605",
+    "order_date": "2026-11-25",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S095",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-AE-006115",
+    "order_date": "2026-11-25",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S085",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
     }
   }
 ]

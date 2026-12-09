@@ -208,19 +208,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-008889",
-    "order_date": "2026-11-15",
-    "quantity": 4,
-    "country_code": "SA",
-    "store_id": "S050",
-    "item": {
-      "item_id": "I009",
-      "item_type": "Water",
-      "item_category": "Beverages",
-      "item_price": 3.95
-    }
-  },
-  {
     "order_id": "ORD-SA-002265",
     "order_date": "2026-11-15",
     "quantity": 4,
@@ -595,19 +582,6 @@
       "item_type": "Beverage Mix",
       "item_category": "Grocery",
       "item_price": 18.94
-    }
-  },
-  {
-    "order_id": "ORD-SA-003274",
-    "order_date": "2026-11-15",
-    "quantity": 5,
-    "country_code": "SA",
-    "store_id": "S092",
-    "item": {
-      "item_id": "I009",
-      "item_type": "Water",
-      "item_category": "Beverages",
-      "item_price": 3.95
     }
   },
   {
@@ -1820,19 +1794,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-009704",
-    "order_date": "2026-11-15",
-    "quantity": 2,
-    "country_code": "AE",
-    "store_id": "S034",
-    "item": {
-      "item_id": "I008",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.61
-    }
-  },
-  {
     "order_id": "ORD-AE-008926",
     "order_date": "2026-11-15",
     "quantity": 9,
@@ -2116,19 +2077,6 @@
       "item_type": "Soft Drink",
       "item_category": "Beverages",
       "item_price": 1.21
-    }
-  },
-  {
-    "order_id": "ORD-SA-009086",
-    "order_date": "2026-11-15",
-    "quantity": 10,
-    "country_code": "SA",
-    "store_id": "S093",
-    "item": {
-      "item_id": "I017",
-      "item_type": "Kitchenware",
-      "item_category": "Home",
-      "item_price": 12.72
     }
   },
   {
@@ -2454,6 +2402,58 @@
       "item_type": "Water",
       "item_category": "Beverages",
       "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-003274",
+    "order_date": "2026-11-15",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S092",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-008889",
+    "order_date": "2026-11-15",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S050",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-009086",
+    "order_date": "2026-11-15",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S093",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-009704",
+    "order_date": "2026-11-15",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
     }
   }
 ]

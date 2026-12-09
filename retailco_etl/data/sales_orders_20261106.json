@@ -1079,19 +1079,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-008035",
-    "order_date": "2026-11-06",
-    "quantity": 4,
-    "country_code": "AE",
-    "store_id": "S025",
-    "item": {
-      "item_id": "I002",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 2.58
-    }
-  },
-  {
     "order_id": "ORD-AE-006550",
     "order_date": "2026-11-06",
     "quantity": 2,
@@ -2028,19 +2015,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-001647",
-    "order_date": "2026-11-06",
-    "quantity": 9,
-    "country_code": "SA",
-    "store_id": "S092",
-    "item": {
-      "item_id": "I005",
-      "item_type": "Beverage Mix",
-      "item_category": "Grocery",
-      "item_price": 18.94
-    }
-  },
-  {
     "order_id": "ORD-AE-005273",
     "order_date": "2026-11-06",
     "quantity": 4,
@@ -2623,6 +2597,32 @@
       "item_type": "Kitchenware",
       "item_category": "Home",
       "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-001647",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S092",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-008035",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S025",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
     }
   }
 ]

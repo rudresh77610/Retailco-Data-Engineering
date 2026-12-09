@@ -1,109 +1,5 @@
 [
   {
-    "order_id": "ORD-AE-001133",
-    "order_date": "2026-13-45",
-    "quantity": 4,
-    "country_code": "AE",
-    "store_id": "S026",
-    "item": {
-      "item_id": "I011",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 19.37
-    }
-  },
-  {
-    "order_id": "ORD-SA-002302",
-    "order_date": "2026-13-45",
-    "quantity": 10,
-    "country_code": "SA",
-    "store_id": "S050",
-    "item": {
-      "item_id": "I005",
-      "item_type": "Beverage Mix",
-      "item_category": "Grocery",
-      "item_price": 18.94
-    }
-  },
-  {
-    "order_id": "ORD-SA-007584",
-    "order_date": "2026-13-45",
-    "quantity": 2,
-    "country_code": "SA",
-    "store_id": "S043",
-    "item": {
-      "item_id": "I008",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.61
-    }
-  },
-  {
-    "order_id": "ORD-AE-006538",
-    "order_date": "2026-13-45",
-    "quantity": 4,
-    "country_code": "AE",
-    "store_id": "S031",
-    "item": {
-      "item_id": "I017",
-      "item_type": "Kitchenware",
-      "item_category": "Home",
-      "item_price": 12.72
-    }
-  },
-  {
-    "order_id": "ORD-AE-000746",
-    "order_date": "2026-13-45",
-    "quantity": 2,
-    "country_code": "AE",
-    "store_id": "S032",
-    "item": {
-      "item_id": "I013",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 9.38
-    }
-  },
-  {
-    "order_id": "ORD-SA-001783",
-    "order_date": "2026-13-45",
-    "quantity": 5,
-    "country_code": "SA",
-    "store_id": "S047",
-    "item": {
-      "item_id": "I013",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 9.38
-    }
-  },
-  {
-    "order_id": "ORD-AE-006108",
-    "order_date": "2026-13-45",
-    "quantity": 7,
-    "country_code": "AE",
-    "store_id": "S085",
-    "item": {
-      "item_id": "I020",
-      "item_type": "Body Care",
-      "item_category": "Personal Care",
-      "item_price": 3.11
-    }
-  },
-  {
-    "order_id": "ORD-SA-004311",
-    "order_date": "2026-13-45",
-    "quantity": 10,
-    "country_code": "SA",
-    "store_id": "S043",
-    "item": {
-      "item_id": "I011",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 19.37
-    }
-  },
-  {
     "order_id": "ORD-SA-010201",
     "order_date": "2026-12-07",
     "quantity": 9,
@@ -741,19 +637,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-010278",
-    "order_date": "2026-12-07",
-    "quantity": 3,
-    "country_code": "AE",
-    "store_id": "S023",
-    "item": {
-      "item_id": "I021",
-      "item_type": "Oral Care",
-      "item_category": "Personal Care",
-      "item_price": 16.7
-    }
-  },
-  {
     "order_id": "ORD-AE-010279",
     "order_date": "2026-12-07",
     "quantity": 3,
@@ -920,6 +803,19 @@
       "item_type": "Juice",
       "item_category": "Beverages",
       "item_price": 7.25
+    }
+  },
+  {
+    "order_id": "ORD-AE-010278",
+    "order_date": "2026-12-07",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S023",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
     }
   }
 ]

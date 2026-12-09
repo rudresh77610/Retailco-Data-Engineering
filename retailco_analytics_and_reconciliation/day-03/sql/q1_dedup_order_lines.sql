@@ -17,7 +17,7 @@ WITH ranked AS (
     SELECT order_id, order_date, quantity, country_code, store_id, city_name,
            item_id, item_type, item_category, item_price, run_id, updated_at,
            ROW_NUMBER() OVER (PARTITION BY order_id, item_id
-                              ORDER BY updated_at DESC, run_id DESC) AS rn
+          ORDER BY updated_at DESC, run_id DESC) AS rn
     FROM clean_sales
 )
 SELECT order_id, order_date, quantity, country_code, store_id, city_name,

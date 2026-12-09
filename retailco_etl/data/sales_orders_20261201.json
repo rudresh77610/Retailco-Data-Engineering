@@ -923,19 +923,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-000462",
-    "order_date": "2026-12-01",
-    "quantity": 8,
-    "country_code": "AE",
-    "store_id": "S026",
-    "item": {
-      "item_id": "I004",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 7.13
-    }
-  },
-  {
     "order_id": "ORD-SA-004943",
     "order_date": "2026-12-01",
     "quantity": 8,
@@ -1258,19 +1245,6 @@
       "item_type": "Kitchenware",
       "item_category": "Home",
       "item_price": 12.72
-    }
-  },
-  {
-    "order_id": "ORD-AE-009115",
-    "order_date": "2026-12-01",
-    "quantity": 7,
-    "country_code": "AE",
-    "store_id": "S028",
-    "item": {
-      "item_id": "I004",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 7.13
     }
   },
   {
@@ -1846,19 +1820,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-005392",
-    "order_date": "2026-12-01",
-    "quantity": 5,
-    "country_code": "SA",
-    "store_id": "S049",
-    "item": {
-      "item_id": "I010",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.21
-    }
-  },
-  {
     "order_id": "ORD-AE-004743",
     "order_date": "2026-12-01",
     "quantity": 3,
@@ -2275,19 +2236,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-000818",
-    "order_date": "2026-12-01",
-    "quantity": 1,
-    "country_code": "AE",
-    "store_id": "S028",
-    "item": {
-      "item_id": "I003",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 8.33
-    }
-  },
-  {
     "order_id": "ORD-AE-003626",
     "order_date": "2026-12-01",
     "quantity": 5,
@@ -2332,6 +2280,58 @@
     "quantity": 6,
     "country_code": "AE",
     "store_id": "S026",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-SA-005392",
+    "order_date": "2026-12-01",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S049",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-AE-009115",
+    "order_date": "2026-12-01",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S028",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-000462",
+    "order_date": "2026-12-01",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S026",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-000818",
+    "order_date": "2026-12-01",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S028",
     "item": {
       "item_id": "I003",
       "item_type": "Staple",

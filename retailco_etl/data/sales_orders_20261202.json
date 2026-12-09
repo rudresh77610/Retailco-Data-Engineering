@@ -403,19 +403,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-008307",
-    "order_date": "2026-12-02",
-    "quantity": 5,
-    "country_code": "SA",
-    "store_id": "S046",
-    "item": {
-      "item_id": "I002",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 2.58
-    }
-  },
-  {
     "order_id": "ORD-AE-006089",
     "order_date": "2026-12-02",
     "quantity": 3,
@@ -699,19 +686,6 @@
       "item_type": "Lighting",
       "item_category": "Electronics",
       "item_price": 18.34
-    }
-  },
-  {
-    "order_id": "ORD-AE-008623",
-    "order_date": "2026-12-02",
-    "quantity": 3,
-    "country_code": "AE",
-    "store_id": "S079",
-    "item": {
-      "item_id": "I012",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 34.28
     }
   },
   {
@@ -1521,19 +1495,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-007593",
-    "order_date": "2026-12-02",
-    "quantity": 1,
-    "country_code": "SA",
-    "store_id": "S040",
-    "item": {
-      "item_id": "I019",
-      "item_type": "Hair Care",
-      "item_category": "Personal Care",
-      "item_price": 16.76
-    }
-  },
-  {
     "order_id": "ORD-SA-002291",
     "order_date": "2026-12-02",
     "quantity": 1,
@@ -1895,19 +1856,6 @@
       "item_type": "Accessory",
       "item_category": "Electronics",
       "item_price": 9.38
-    }
-  },
-  {
-    "order_id": "ORD-AE-008114",
-    "order_date": "2026-12-02",
-    "quantity": 1,
-    "country_code": "AE",
-    "store_id": "S081",
-    "item": {
-      "item_id": "I018",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 25.62
     }
   },
   {
@@ -2727,6 +2675,58 @@
       "item_type": "Textile",
       "item_category": "Home",
       "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-SA-007593",
+    "order_date": "2026-12-02",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S040",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-008623",
+    "order_date": "2026-12-02",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S079",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-AE-008114",
+    "order_date": "2026-12-02",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-SA-008307",
+    "order_date": "2026-12-02",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S046",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
     }
   }
 ]

@@ -780,19 +780,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-000306",
-    "order_date": "2026-11-20",
-    "quantity": 2,
-    "country_code": "AE",
-    "store_id": "S035",
-    "item": {
-      "item_id": "I021",
-      "item_type": "Oral Care",
-      "item_category": "Personal Care",
-      "item_price": 16.7
-    }
-  },
-  {
     "order_id": "ORD-SA-003531",
     "order_date": "2026-11-20",
     "quantity": 2,
@@ -1287,19 +1274,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-001785",
-    "order_date": "2026-11-20",
-    "quantity": 4,
-    "country_code": "SA",
-    "store_id": "S041",
-    "item": {
-      "item_id": "I014",
-      "item_type": "Lighting",
-      "item_category": "Electronics",
-      "item_price": 18.34
-    }
-  },
-  {
     "order_id": "ORD-AE-009141",
     "order_date": "2026-11-20",
     "quantity": 2,
@@ -1492,19 +1466,6 @@
       "item_type": "Lighting",
       "item_category": "Electronics",
       "item_price": 18.34
-    }
-  },
-  {
-    "order_id": "ORD-AE-002867",
-    "order_date": "2026-11-20",
-    "quantity": 9,
-    "country_code": "AE",
-    "store_id": "S027",
-    "item": {
-      "item_id": "I012",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 34.28
     }
   },
   {
@@ -2301,19 +2262,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-003083",
-    "order_date": "2026-11-20",
-    "quantity": 4,
-    "country_code": "AE",
-    "store_id": "S082",
-    "item": {
-      "item_id": "I017",
-      "item_type": "Kitchenware",
-      "item_category": "Home",
-      "item_price": 12.72
-    }
-  },
-  {
     "order_id": "ORD-SA-005674",
     "order_date": "2026-11-20",
     "quantity": 9,
@@ -2441,19 +2389,6 @@
       "item_type": "Staple",
       "item_category": "Grocery",
       "item_price": 7.13
-    }
-  },
-  {
-    "order_id": "ORD-SA-001882",
-    "order_date": "2026-11-20",
-    "quantity": 4,
-    "country_code": "SA",
-    "store_id": "S050",
-    "item": {
-      "item_id": "I015",
-      "item_type": "Cleaning",
-      "item_category": "Home",
-      "item_price": 27.75
     }
   },
   {
@@ -2727,6 +2662,71 @@
       "item_type": "Soft Drink",
       "item_category": "Beverages",
       "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-SA-001882",
+    "order_date": "2026-11-20",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S050",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-AE-002867",
+    "order_date": "2026-11-20",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S027",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-AE-003083",
+    "order_date": "2026-11-20",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S082",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-000306",
+    "order_date": "2026-11-20",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S035",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-001785",
+    "order_date": "2026-11-20",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S041",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
     }
   }
 ]
