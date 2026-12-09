@@ -312,19 +312,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-010043",
-    "order_date": "2026-12-06",
-    "quantity": 9,
-    "country_code": "SA",
-    "store_id": "S092",
-    "item": {
-      "item_id": "I016",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 24.07
-    }
-  },
-  {
     "order_id": "ORD-AE-010045",
     "order_date": "2026-12-06",
     "quantity": 2,
@@ -387,19 +374,6 @@
       "item_type": "Textile",
       "item_category": "Home",
       "item_price": 25.62
-    }
-  },
-  {
-    "order_id": "ORD-SA-010050",
-    "order_date": "2026-12-06",
-    "quantity": 3,
-    "country_code": "SA",
-    "store_id": "S096",
-    "item": {
-      "item_id": "I012",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 34.28
     }
   },
   {
@@ -676,19 +650,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-010095",
-    "order_date": "2026-12-06",
-    "quantity": 8,
-    "country_code": "SA",
-    "store_id": "S041",
-    "item": {
-      "item_id": "I010",
-      "item_type": "Soft Drink",
-      "item_category": "Beverages",
-      "item_price": 1.21
-    }
-  },
-  {
     "order_id": "ORD-AE-010096",
     "order_date": "2026-12-06",
     "quantity": 10,
@@ -907,19 +868,6 @@
       "item_type": "Staple",
       "item_category": "Grocery",
       "item_price": 8.33
-    }
-  },
-  {
-    "order_id": "ORD-SA-010120",
-    "order_date": "2026-12-06",
-    "quantity": 10,
-    "country_code": "SA",
-    "store_id": "S095",
-    "item": {
-      "item_id": "I011",
-      "item_type": "Accessory",
-      "item_category": "Electronics",
-      "item_price": 19.37
     }
   },
   {
@@ -1196,19 +1144,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-010160",
-    "order_date": "2026-12-06",
-    "quantity": 7,
-    "country_code": "SA",
-    "store_id": "S091",
-    "item": {
-      "item_id": "I006",
-      "item_type": "Snack",
-      "item_category": "Grocery",
-      "item_price": 17.56
-    }
-  },
-  {
     "order_id": "ORD-SA-010161",
     "order_date": "2026-12-06",
     "quantity": 3,
@@ -1388,19 +1323,6 @@
       "item_type": "Soft Drink",
       "item_category": "Beverages",
       "item_price": 1.61
-    }
-  },
-  {
-    "order_id": "ORD-AE-010183",
-    "order_date": "2026-12-06",
-    "quantity": 3,
-    "country_code": "AE",
-    "store_id": "S028",
-    "item": {
-      "item_id": "I015",
-      "item_type": "Cleaning",
-      "item_category": "Home",
-      "item_price": 27.75
     }
   },
   {
@@ -1622,6 +1544,84 @@
       "item_type": "Accessory",
       "item_category": "Electronics",
       "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-SA-010043",
+    "order_date": "2026-12-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S092",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-SA-010050",
+    "order_date": "2026-12-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S096",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-SA-010095",
+    "order_date": "2026-12-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S041",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-SA-010120",
+    "order_date": "2026-12-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S095",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-SA-010160",
+    "order_date": "2026-12-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S091",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-AE-010183",
+    "order_date": "2026-12-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S028",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
     }
   }
 ]

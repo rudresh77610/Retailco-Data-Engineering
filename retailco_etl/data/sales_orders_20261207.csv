@@ -1,7 +1,4 @@
 order_id,order_date,quantity,country_code,store_id,item_id,item_type,item_category,item_price
-ORD-IN-007685,2026-13-45,9,IN,S068,I019,Hair Care,Personal Care,16.76
-ORD-IN-004265,2026-13-45,9,IN,S064,I012,Accessory,Electronics,34.28
-ORD-IN-000546,2026-13-45,4,IN,S005,I007,Juice,Beverages,7.25
 ORD-IN-010203,2026-12-07,10,IN,S012,I011,Accessory,Electronics,19.37
 ORD-IN-010204,2026-12-07,4,IN,S016,I016,Textile,Home,24.07
 ORD-IN-010206,2026-12-07,6,IN,S006,I016,Textile,Home,24.07

@@ -715,19 +715,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-000930",
-    "order_date": "2026-11-30",
-    "quantity": 1,
-    "country_code": "SA",
-    "store_id": "S099",
-    "item": {
-      "item_id": "I020",
-      "item_type": "Body Care",
-      "item_category": "Personal Care",
-      "item_price": 3.11
-    }
-  },
-  {
     "order_id": "ORD-SA-007324",
     "order_date": "2026-11-30",
     "quantity": 8,
@@ -868,19 +855,6 @@
       "item_type": "Skin Care",
       "item_category": "Personal Care",
       "item_price": 14.87
-    }
-  },
-  {
-    "order_id": "ORD-SA-003123",
-    "order_date": "2026-11-30",
-    "quantity": 2,
-    "country_code": "SA",
-    "store_id": "S046",
-    "item": {
-      "item_id": "I019",
-      "item_type": "Hair Care",
-      "item_category": "Personal Care",
-      "item_price": 16.76
     }
   },
   {
@@ -2405,19 +2379,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-009179",
-    "order_date": "2026-11-30",
-    "quantity": 5,
-    "country_code": "AE",
-    "store_id": "S033",
-    "item": {
-      "item_id": "I021",
-      "item_type": "Oral Care",
-      "item_category": "Personal Care",
-      "item_price": 16.7
-    }
-  },
-  {
     "order_id": "ORD-AE-001025",
     "order_date": "2026-11-30",
     "quantity": 2,
@@ -2545,19 +2506,6 @@
       "item_type": "Staple",
       "item_category": "Grocery",
       "item_price": 8.33
-    }
-  },
-  {
-    "order_id": "ORD-AE-009545",
-    "order_date": "2026-11-30",
-    "quantity": 10,
-    "country_code": "AE",
-    "store_id": "S081",
-    "item": {
-      "item_id": "I005",
-      "item_type": "Beverage Mix",
-      "item_category": "Grocery",
-      "item_price": 18.94
     }
   },
   {
@@ -2808,19 +2756,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-004235",
-    "order_date": "2026-11-30",
-    "quantity": 9,
-    "country_code": "SA",
-    "store_id": "S088",
-    "item": {
-      "item_id": "I003",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 8.33
-    }
-  },
-  {
     "order_id": "ORD-AE-004515",
     "order_date": "2026-11-30",
     "quantity": 3,
@@ -2857,6 +2792,71 @@
       "item_type": "Skin Care",
       "item_category": "Personal Care",
       "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-000930",
+    "order_date": "2026-11-30",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S099",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-SA-003123",
+    "order_date": "2026-11-30",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S046",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-004235",
+    "order_date": "2026-11-30",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S088",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-AE-009545",
+    "order_date": "2026-11-30",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-009179",
+    "order_date": "2026-11-30",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S033",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
     }
   }
 ]

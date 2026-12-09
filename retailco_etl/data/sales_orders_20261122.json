@@ -221,19 +221,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-004754",
-    "order_date": "2026-11-22",
-    "quantity": 6,
-    "country_code": "AE",
-    "store_id": "S085",
-    "item": {
-      "item_id": "I002",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 2.58
-    }
-  },
-  {
     "order_id": "ORD-AE-004146",
     "order_date": "2026-11-22",
     "quantity": 8,
@@ -1027,19 +1014,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-009045",
-    "order_date": "2026-11-22",
-    "quantity": 1,
-    "country_code": "SA",
-    "store_id": "S044",
-    "item": {
-      "item_id": "I017",
-      "item_type": "Kitchenware",
-      "item_category": "Home",
-      "item_price": 12.72
-    }
-  },
-  {
     "order_id": "ORD-SA-001515",
     "order_date": "2026-11-22",
     "quantity": 4,
@@ -1206,19 +1180,6 @@
       "item_type": "Accessory",
       "item_category": "Electronics",
       "item_price": 34.28
-    }
-  },
-  {
-    "order_id": "ORD-SA-005927",
-    "order_date": "2026-11-22",
-    "quantity": 5,
-    "country_code": "SA",
-    "store_id": "S038",
-    "item": {
-      "item_id": "I016",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 24.07
     }
   },
   {
@@ -2067,19 +2028,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-006269",
-    "order_date": "2026-11-22",
-    "quantity": 8,
-    "country_code": "SA",
-    "store_id": "S048",
-    "item": {
-      "item_id": "I018",
-      "item_type": "Textile",
-      "item_category": "Home",
-      "item_price": 25.62
-    }
-  },
-  {
     "order_id": "ORD-SA-002105",
     "order_date": "2026-11-22",
     "quantity": 7,
@@ -2480,6 +2428,58 @@
       "item_type": "Kitchenware",
       "item_category": "Home",
       "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-004754",
+    "order_date": "2026-11-22",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S085",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-SA-005927",
+    "order_date": "2026-11-22",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S038",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-SA-009045",
+    "order_date": "2026-11-22",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S044",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-006269",
+    "order_date": "2026-11-22",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S048",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
     }
   }
 ]

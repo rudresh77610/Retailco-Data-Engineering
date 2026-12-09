@@ -66,3 +66,27 @@ psql -d retailco_database -f performance/add_index.sql
 psql -d retailco_database -f performance/selective_query.sql
 
 The first selective_query.sql is before the index, and the second is after. The benchmark uses its own bench schema, so your real tables are not touched. Results from my test run are in performance/results.md.
+
+
+
+
+SELECT order_id,customer_id,order_date,quantity,item_id,updated_at,status, run_id,COUNT(customer_id) FROM orders GROUPBY order_id,customer_id,order_date,quantity,item_id,updated_at,status, run_id HAVING COUNT(customer_id)>1"
+
+
+
+ order_id      TEXT PRIMARY KEY,
+    customer_id   TEXT,
+    order_date    DATE,
+    quantity      INTEGER,
+    country_code  TEXT,
+    store_id      TEXT,
+    item_id       TEXT,
+    item_price    NUMERIC(10, 2),
+    status        TEXT,
+    updated_at    TIMESTAMP,
+    channel       TEXT,
+    run_id        TEXT,
+    loaded_at
+
+
+    

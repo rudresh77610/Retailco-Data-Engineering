@@ -481,19 +481,6 @@
     }
   },
   {
-    "order_id": "ORD-SA-004442",
-    "order_date": "2026-11-12",
-    "quantity": 9,
-    "country_code": "SA",
-    "store_id": "S087",
-    "item": {
-      "item_id": "I014",
-      "item_type": "Lighting",
-      "item_category": "Electronics",
-      "item_price": 18.34
-    }
-  },
-  {
     "order_id": "ORD-AE-004921",
     "order_date": "2026-11-12",
     "quantity": 7,
@@ -1716,19 +1703,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-002857",
-    "order_date": "2026-11-12",
-    "quantity": 8,
-    "country_code": "AE",
-    "store_id": "S077",
-    "item": {
-      "item_id": "I017",
-      "item_type": "Kitchenware",
-      "item_category": "Home",
-      "item_price": 12.72
-    }
-  },
-  {
     "order_id": "ORD-SA-004188",
     "order_date": "2026-11-12",
     "quantity": 4,
@@ -2181,19 +2155,6 @@
       "item_type": "Staple",
       "item_category": "Grocery",
       "item_price": 8.33
-    }
-  },
-  {
-    "order_id": "ORD-AE-000072",
-    "order_date": "2026-11-12",
-    "quantity": 9,
-    "country_code": "AE",
-    "store_id": "S026",
-    "item": {
-      "item_id": "I004",
-      "item_type": "Staple",
-      "item_category": "Grocery",
-      "item_price": 7.13
     }
   },
   {
@@ -2792,6 +2753,45 @@
       "item_type": "Soft Drink",
       "item_category": "Beverages",
       "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-AE-000072",
+    "order_date": "2026-11-12",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S026",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-002857",
+    "order_date": "2026-11-12",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S077",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-004442",
+    "order_date": "2026-11-12",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S087",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
     }
   }
 ]

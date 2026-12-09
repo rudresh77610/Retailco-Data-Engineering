@@ -1898,19 +1898,6 @@
     }
   },
   {
-    "order_id": "ORD-AE-007900",
-    "order_date": "2026-12-03",
-    "quantity": 3,
-    "country_code": "AE",
-    "store_id": "S078",
-    "item": {
-      "item_id": "I017",
-      "item_type": "Kitchenware",
-      "item_category": "Home",
-      "item_price": 12.72
-    }
-  },
-  {
     "order_id": "ORD-AE-005908",
     "order_date": "2026-12-03",
     "quantity": 3,
@@ -2519,6 +2506,19 @@
       "item_type": "Hair Care",
       "item_category": "Personal Care",
       "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-007900",
+    "order_date": "2026-12-03",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S078",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
     }
   }
 ]
